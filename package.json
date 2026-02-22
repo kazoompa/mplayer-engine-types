@@ -1,0 +1,8 @@
+{
+  "name": "mplayer-engine-types",
+  "version": "0.1.0",
+  "main": "index.ts",
+  "peerDependencies": {
+    "mongodb": ">=6"
+  }
+}
